@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishingGuard AI</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header class="header">
+            <div class="logo">PG</div>
+            <div>
+                <h1>PhishingGuard <span>AI</span></h1>
+                <p>Intelligent Threat Detection</p>
+            </div>
+        </header>
+
+        <main>
+            <section class="scanner">
+                <h2>Website Security Scanner</h2>
+                <p class="subtitle">
+                    Analyze a URL using our Random Forest AI model.
+                </p>
+
+                <label for="urlInput">Website URL</label>
+
+                <input
+                    type="url"
+                    id="urlInput"
+                    placeholder="https://example.com"
+                    autocomplete="url"
+                >
+
+                <button id="scanButton" type="button">
+                    <span id="buttonText">Analyze Website</span>
+                </button>
+
+                <p id="statusMessage" class="status" role="status">
+                    Ready to scan
+                </p>
+            </section>
+
+            <section id="resultSection" class="results hidden">
+
+                <h2>AI Analysis Results</h2>
+
+                <div id="predictionCard" class="prediction-card">
+                    <p class="result-label">AI Prediction</p>
+                    <h3 id="predictionResult">Unknown</h3>
+                    <p id="predictionDescription"></p>
+                </div>
+
+                <div class="result-card">
+                    <p class="result-label">Phishing Probability</p>
+
+                    <div class="probability-row">
+                        <strong id="probabilityValue">0%</strong>
+                    </div>
+
+                    <div class="progress-background">
+                        <div id="probabilityBar" class="progress-bar"></div>
+                    </div>
+                </div>
+
+                <div class="result-card">
+                    <p class="result-label">Model Information</p>
+                    <p id="modelName" class="model-name"></p>
+                </div>
+
+                <div class="result-card">
+                    <p class="result-label">URL Analyzed</p>
+                    <p id="analyzedUrl" class="analyzed-url"></p>
+                </div>
+
+                <div class="result-card">
+                    <p class="result-label">Extracted Features</p>
+                    <div id="featuresList" class="features-list"></div>
+                </div>
+
+                <p class="disclaimer">
+                    AI predictions are estimates, not confirmed safety
+                    verdicts. Do not enter sensitive information on
+                    unfamiliar websites.
+                </p>
+
+            </section>
+        </main>
+
+        <footer>
+            <p>PhishingGuard AI &copy; 2026</p>
+            <p>Defensive URL Analysis</p>
+        </footer>
+
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
